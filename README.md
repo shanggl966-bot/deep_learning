@@ -1,6 +1,6 @@
 # deep_learning
 
-Author: Guanlin Shang  
+Author: Colin Shang  
 Institution: Tsinghua University  
 Started: 2026-02  
 
